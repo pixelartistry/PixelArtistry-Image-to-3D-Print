@@ -203,6 +203,6 @@ Qwen-Image 2.1 is only needed for the optional image step and for Multiview. If 
 ## PixelArtistry
 
 - Website: https://pixel-artistry.com
-- YouTube: https://www.youtube.com/@PixelArtistry_
+- YouTube: [youtube.com/@PixelArtistry_](https://www.youtube.com/@PixelArtistry_)
 - X: https://x.com/philippsieben
 - Newsletter FutureFrames: https://pixel-artistry.com/newsletter
