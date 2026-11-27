@@ -9,7 +9,7 @@ One image in, a **watertight, print-ready 3D model** out. Free and local in Comf
 *The example image from the video, made with Qwen-Image 2.1 at 2048 × 2048.*
 
 > [!IMPORTANT]
-> **Before you start:** install **[ComfyUI Easy-Install](https://github.com/Tavris1/ComfyUI-Easy-Install)** and **TRELLIS.2** first, by following my **[TRELLIS.2 Installation Guide](https://go.pixel-artistry.com/Trellis2InstallationGuide)**. This installer builds on that setup and won't work without it.
+> **Before you start:** install **[ComfyUI Easy-Install](https://github.com/Tavris1/ComfyUI-Easy-Install)** and **TRELLIS.2** first, by following my **[TRELLIS.2 Installation Guide](https://pixel-artistry.com/Trellis2InstallationGuide)**. This installer builds on that setup and won't work without it.
 
 ## What you get
 
@@ -27,7 +27,7 @@ The three single-image workflows use the same models and the same seeds. The tie
 
 ## Requirements
 
-- **A working ComfyUI + TRELLIS.2 setup – follow the [TRELLIS.2 Installation Guide](https://go.pixel-artistry.com/Trellis2InstallationGuide)**
+- **A working ComfyUI + TRELLIS.2 setup – follow the [TRELLIS.2 Installation Guide](https://pixel-artistry.com/Trellis2InstallationGuide)**
 - Windows 10 or 11, NVIDIA GPU (RTX 20 series or newer)
 - **Latest ComfyUI.** Qwen-Image 2.1 and Pixal3D are core nodes
 - [ComfyUI Easy-Install](https://github.com/Tavris1/ComfyUI-Easy-Install) with Python 3.12 and PyTorch 2.8.0 + CUDA 12.8
@@ -143,7 +143,7 @@ RTX 5080 16 GB, 48 GB RAM.
 
 The Multiview models need about 12 GB VRAM in my earlier multiview tests. I haven't measured this print chain on smaller cards.
 
-The PixelArtistry Trellis2+Pixal3D Workflow Pack covers multiview in depth in its PDF guide (more settings, troubleshooting): [Workflow Pack waitlist](https://go.pixel-artistry.com/Trellis2WorkflowPackWaitlist).
+The PixelArtistry Trellis2+Pixal3D Workflow Pack covers multiview in depth in its PDF guide (more settings, troubleshooting): [Workflow Pack waitlist](https://pixel-artistry.com/Trellis2WorkflowPackWaitlist).
 
 ## Troubleshooting
 
@@ -205,4 +205,4 @@ Qwen-Image 2.1 is only needed for the optional image step and for Multiview. If 
 - Website: https://pixel-artistry.com
 - YouTube: https://www.youtube.com/@PixelArtistry_
 - X: https://x.com/philippsieben
-- Newsletter FutureFrames: https://go.pixel-artistry.com/newsletter
+- Newsletter FutureFrames: https://pixel-artistry.com/newsletter
